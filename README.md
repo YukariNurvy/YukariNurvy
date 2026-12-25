@@ -169,13 +169,7 @@ me = Yukari()
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
 
-
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YukariNurvy&bg_color=1A0F3D&color=C4A5FF&line=9D6BF5&point=FFFFFF&area=true&hide_border=true" width="98%" alt="GitHub contribution activity graph" />
-
-</div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
