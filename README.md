@@ -172,17 +172,6 @@ me = Yukari()
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 
-<div align="center">
-
-## 🌌 Contribution Activity
-
-*Every commit tells a story of progress.*
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YukariNurvy&theme=midnight_purple&utcOffset=7" width="49%" alt="Productive time" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/calendar?username=YukariNurvy&theme=midnight_purple" width="98%" alt="Contribution calendar" />
-
-<br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=YukariNurvy&bg_color=1A0F3D&color=C4A5FF&line=9D6BF5&point=FFFFFF&area=true&hide_border=true" width="98%" alt="GitHub contribution activity graph" />
 
