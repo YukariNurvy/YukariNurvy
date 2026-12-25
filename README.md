@@ -106,11 +106,7 @@ me = Yukari()
 <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=dark" alt="Database and development tools" />
 </p>
 
-### 🌱 Currently Exploring
 
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,docker&theme=dark" alt="Technologies to explore" />
-</p>
 
 <sub>These represent technologies of interest, not necessarily production-level proficiency.</sub>
 
