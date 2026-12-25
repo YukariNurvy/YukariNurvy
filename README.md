@@ -165,10 +165,6 @@ me = Yukari()
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=YukariNurvy&hide_border=true&background=1A0F3D&ring=C4A5FF&fire=E4D4FF&currStreakLabel=C4A5FF&sideLabels=C4A5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9D8AC7" width="70%" alt="Contribution streak" />
-
-</div>
-
 
 
 <img src="./assets/divider.svg" width="100%" alt="" />
