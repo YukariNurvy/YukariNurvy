@@ -171,16 +171,20 @@ me = Yukari()
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
+
 <div align="center">
 
-## 🐍 Contribution Garden
+## 🌌 Contribution Activity
 
-*Growing one commit at a time.*
+*Every commit tells a story of progress.*
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YukariNurvy/YukariNurvy/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/YukariNurvy/YukariNurvy/output/snake.svg" width="100%" alt="Snake eating the contribution graph" />
-</picture>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YukariNurvy&theme=midnight_purple&utcOffset=7" width="49%" alt="Productive time" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/calendar?username=YukariNurvy&theme=midnight_purple" width="98%" alt="Contribution calendar" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YukariNurvy&bg_color=1A0F3D&color=C4A5FF&line=9D6BF5&point=FFFFFF&area=true&hide_border=true" width="98%" alt="GitHub contribution activity graph" />
 
 </div>
 
