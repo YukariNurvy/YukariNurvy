@@ -15,11 +15,19 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Hi%2C+welcome+to+my+little+corner+%F0%9F%8C%99;I+build+things+for+the+web;Currently+exploring+machine+learning;Turning+ideas+into+reality;Always+curious%2C+always+learning" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3500&pause=1000&color=C4A5FF&center=true&vCenter=true&width=650&lines=Hi%2C+welcome+to+my+little+corner+%F0%9F%8C%99;I+build+things+for+the+web;Exploring+the+world+of+technology;Currently+learning+machine+learning;Turning+ideas+into+reality;Always+curious%2C+always+learning" alt="Animated introduction" />
 
 <br/><br/>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A0F3D,50:6D28D9,100:1A0F3D&height=2&section=header" width="65%" alt="" />
+
+<br/>
+
 <em>Building with curiosity. Growing through every line of code.</em>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&duration=4000&pause=1500&color=9D8AC7&center=true&vCenter=true&width=450&lines=Code+%E2%80%A2+Create+%E2%80%A2+Learn+%E2%80%A2+Repeat" alt="Developer motto" />
 
 </div>
 
@@ -55,6 +63,12 @@ I believe every project, regardless of its size, is an opportunity to learn some
 </tr>
 </table>
 
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=500&lines=Curiosity+drives+innovation;Every+project+teaches+something;Small+steps%2C+meaningful+progress" alt="Animated developer thoughts" />
+
+</div>
+
 ### A little more about me
 
 ```python
@@ -84,7 +98,7 @@ me = Yukari()
 
 ## 🛠️ Technology & Toolbox
 
-*Tools I use and technologies I'm exploring.*
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&duration=3500&pause=1200&color=9D8AC7&center=true&vCenter=true&width=480&lines=My+tools+for+building+digital+experiences;Learning+one+technology+at+a+time" alt="Toolbox subtitle" />
 
 </div>
 
@@ -106,9 +120,7 @@ me = Yukari()
 <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=dark" alt="Database and development tools" />
 </p>
 
-
-
-<sub>These represent technologies of interest, not necessarily production-level proficiency.</sub>
+<sub>Technologies represent tools I use or explore, not necessarily production-level proficiency.</sub>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -116,9 +128,9 @@ me = Yukari()
 
 ## 🚀 Selected Projects
 
-*Some things I've been working on.*
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&duration=3500&pause=1200&color=9D8AC7&center=true&vCenter=true&width=450&lines=Ideas+become+projects;Projects+become+experience" alt="Project subtitle" />
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/YukariNurvy?tab=repositories">
   <img src="./assets/zeka.svg" width="49%" alt="Zeka Game Lab: gaming community site with a backend API" />
@@ -151,9 +163,9 @@ me = Yukari()
 
 ## 📊 GitHub Journey
 
-*Every contribution is a small step forward.*
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&duration=3500&pause=1200&color=9D8AC7&center=true&vCenter=true&width=480&lines=Every+contribution+matters;Progress+over+perfection;Keep+building%2C+keep+growing" alt="GitHub journey subtitle" />
 
-<br/>
+<br/><br/>
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YukariNurvy&theme=radical" width="98%" alt="Contribution overview" />
 
@@ -165,7 +177,9 @@ me = Yukari()
 
 <br/><br/>
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YukariNurvy&bg_color=1A0F3D&color=C4A5FF&line=9D6BF5&point=FFFFFF&area=true&hide_border=true" width="98%" alt="GitHub activity graph" />
 
+</div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -173,9 +187,9 @@ me = Yukari()
 
 <div align="center">
 
-> "Great things are not built in a day. They are built one small improvement at a time."
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4500&pause=1800&color=C4A5FF&center=true&vCenter=true&width=650&lines=Great+things+take+time.;Every+line+of+code+is+a+new+lesson.;Keep+learning.+Keep+creating." alt="Animated philosophy" />
 
-<br/>
+<br/><br/>
 
 | | |
 |:---:|:---:|
@@ -192,9 +206,9 @@ me = Yukari()
 
 ## 🌐 Let's Connect
 
-*Have an idea, project, or just want to say hello?*
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&duration=3500&pause=1200&color=9D8AC7&center=true&vCenter=true&width=450&lines=Have+an+idea%3F+Let's+build+something.;Always+happy+to+connect+and+collaborate." alt="Connect subtitle" />
 
-<br/>
+<br/><br/>
 
 <a href="https://zeka.web.id">
   <img src="https://img.shields.io/badge/Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
@@ -211,6 +225,8 @@ me = Yukari()
 
 **💜 Code. Create. Learn. Repeat.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0824,50:6D28D9,100:C4A5FF&height=140&section=footer&text=Thanks%20for%20visiting&fontSize=28&fontColor=ffffff&fontAlignY=70" width="100%" alt="Thanks for visiting" />
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0824,35:4C1D95,70:7C3AED,100:C4A5FF&height=170&section=footer&text=Thanks%20for%20visiting&fontSize=28&fontColor=ffffff&fontAlignY=65&animation=fadeIn" width="100%" alt="Animated purple footer wave" />
 
 </div>
